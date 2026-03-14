@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Watch Video Earn Money</title>
+</head>
+
+<body>
+
+<h1>Welcome to Earnings Tax Invited</h1>
+
+<p>Watch videos and earn rewards.</p>
+
+<video width="320" controls>
+  <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+</video>
+
+<br><br>
+
+<button onclick="earn()">Claim Reward</button>
+
+<p id="balance">Balance: $0.00</p>
+
+<script>
+let balance = 0;
+
+function earn(){
+balance += 0.01;
+document.getElementById("balance").innerText = "Balance: $" + balance.toFixed(2);
+}
+</script>
+
+</body>
+</html>
